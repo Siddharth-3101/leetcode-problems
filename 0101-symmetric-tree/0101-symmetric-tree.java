@@ -14,7 +14,7 @@
  * }
  */
 class Solution {
-    public boolean isMirror(TreeNode left,TreeNode right){
+    public boolean SameTree(TreeNode left,TreeNode right){
         if(left==null && right==null){
             return true;
         }
@@ -24,9 +24,9 @@ class Solution {
         if(left.val!=right.val){
             return false;
         }
-        return isMirror(left.left,right.right) && isMirror(left.right,right.left);
+        return SameTree(left.left,right.right) && SameTree(left.right,right.left);
     }
     public boolean isSymmetric(TreeNode root) {
-        return isMirror(root.left,root.right);
+        return SameTree(root.left,root.right);
     }
 }
