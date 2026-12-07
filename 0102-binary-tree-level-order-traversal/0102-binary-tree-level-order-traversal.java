@@ -24,7 +24,7 @@ class Solution {
         while(!queue.isEmpty()){
             int size=queue.size();
             List<Integer> level=new ArrayList<>();
-            for(int i=0;i<size;i++){
+            while(size>0){
                 TreeNode node=queue.poll();
                 level.add(node.val);
                 if(node.left!=null){
@@ -33,6 +33,7 @@ class Solution {
                 if(node.right!=null){
                     queue.offer(node.right);
                 }
+                size--;
             }
             ans.add(level);
         }
