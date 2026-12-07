@@ -14,7 +14,7 @@
  * }
  */
 class Solution {
-    int depth(TreeNode root){
+    public int depth(TreeNode root){
         if(root==null){
             return 0;
         }
